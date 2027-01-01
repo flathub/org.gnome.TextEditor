@@ -78,8 +78,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.gnome.org/sources/gnome-text-editor/51/gnome-text-editor-51.0.tar.xz",
-                    "sha256": "2b76e6da1506346c54b36ba1a3aeedcd28f4cb7d6a8793d217f209456c92dd4c",
+                    "url": "https://download.gnome.org/sources/gnome-text-editor/51/gnome-text-editor-51.1.tar.xz",
+                    "sha256": "16ce911c453f9eb7d881647d146f4aee0d34fe79964d36c419899b964fb337f6",
                     "x-checker-data": {
                         "type": "gnome",
                         "name": "gnome-text-editor"
